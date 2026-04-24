@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "me.evo.golden_mixer_fix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "dndesires.GoldenMixerBEMixin"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}
